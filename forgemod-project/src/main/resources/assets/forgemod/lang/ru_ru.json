@@ -1,0 +1,14 @@
+{
+  "block.forgemod.rainbow_ore": "Радужная руда",
+  "block.forgemod.mold_block": "Форма",
+  "item.forgemod.rainbow_ore": "Радужная руда",
+  "item.forgemod.rainbow_gem": "Радужный самоцвет",
+  "item.forgemod.earth_sword": "Земляной меч",
+  "item.forgemod.copper_sword": "Медный меч",
+  "item.forgemod.iron_sword": "Кованый железный меч",
+  "item.forgemod.gold_sword": "Золотой меч жизни",
+  "item.forgemod.diamond_sword": "Алмазный меч удачи",
+  "item.forgemod.rainbow_sword": "Радужный меч",
+  "item.forgemod.quest_giver_spawn_egg": "Яйцо призыва: Мастер Горн",
+  "entity.forgemod.quest_giver": "Мастер Горн"
+}

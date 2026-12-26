@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "forgemod",
+  "version": "1.0.0",
+  "name": "Forge Mod",
+  "description": "Формы, мечи со способностями, радужная руда, квесты.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.forgemod.ForgeMod"],
+    "client": ["com.example.forgemod.client.ForgeModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
